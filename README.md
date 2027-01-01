@@ -1,46 +1,66 @@
 <div align="center">
 
-<img src="assets/logo.png" width="120" alt="Nexora logo">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1746C8,100:102653&height=220&section=header&text=NEXORA&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Posts%20%C2%B7%20Stories%20%C2%B7%20Reels%20%C2%B7%20Chat&descAlignY=58&descSize=22" width="100%">
 
-# Nexora
+<img src="assets/logo.png" width="110" alt="Nexora logo">
 
-**Posts, stories, reels and chat — one clean social app for Android.**
+### One clean social app for Android — built solo in Bangladesh
 
-[![Download APK](https://img.shields.io/badge/Download-APK_v0.10.4-1746C8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mahadixsneha/Nexora/releases/download/v0.10.4/Nexora-release.apk)
-![Android](https://img.shields.io/badge/Android-22.9_MB-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-0.10.4-102653?style=for-the-badge)
+[![Download APK](https://img.shields.io/badge/%E2%AC%87%20Download%20APK-v0.10.4-1746C8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mahadixsneha/Nexora/releases/download/v0.10.4/Nexora-release.apk)
+[![Size](https://img.shields.io/badge/Size-22.9%20MB-3DDC84?style=for-the-badge)](https://github.com/mahadixsneha/Nexora/releases)
+[![Release](https://img.shields.io/github/v/release/mahadixsneha/Nexora?style=for-the-badge&color=102653&label=Latest)](https://github.com/mahadixsneha/Nexora/releases)
+[![Downloads](https://img.shields.io/github/downloads/mahadixsneha/Nexora/total?style=for-the-badge&color=FF8A00&label=Downloads)](https://github.com/mahadixsneha/Nexora/releases)
 
 </div>
 
-## Screenshots
+---
 
-<p align="center">
-  <img src="assets/shot-1.jpg" width="19%">
-  <img src="assets/shot-2.jpg" width="19%">
-  <img src="assets/shot-3.jpg" width="19%">
-  <img src="assets/shot-4.jpg" width="19%">
-  <img src="assets/shot-5.jpg" width="19%">
-</p>
+## 📱 Screenshots
 
-## Features
+<div align="center">
 
-- **Posts & Stories** — share moments with friends, story stickers, feeling/location tags
-- **Reels** — short videos that auto-delete after 30 days, save & share
-- **Chat** — voice messages, photos, reactions, reply / forward / unsend, typing & seen, online / last-seen
-- **Friends** — suggestions, birthday reminders, report & spam handling
-- **Smart notifications** — taps open the exact chat
-- **Clean design** — white & royal-blue, only 22.9 MB
+<img src="assets/shot-1.jpg" width="18%"> <img src="assets/shot-2.jpg" width="18%"> <img src="assets/shot-3.jpg" width="18%"> <img src="assets/shot-4.jpg" width="18%"> <img src="assets/shot-5.jpg" width="18%">
 
-## Download
+</div>
 
-Latest: **[Nexora v0.10.4 APK](https://github.com/mahadixsneha/Nexora/releases/download/v0.10.4/Nexora-release.apk)**
+---
 
-> Direct APK install — allow "install from unknown sources". Not on Play Store yet.
+## ✨ Features
 
-## Privacy
+| | |
+|---|---|
+| 📝 **Posts & Stories** | Share moments, story stickers, feeling & location tags |
+| 🎬 **Reels** | Short videos, auto-delete after 30 days, save & share |
+| 💬 **Chat** | Voice messages, photos, reactions, reply / forward / unsend |
+| 🟢 **Presence** | Typing & seen indicators, online / last-seen |
+| 👥 **Friends** | Suggestions, birthday reminders, report & spam handling |
+| 🔔 **Notifications** | Tap opens the exact chat, announcement pictures in push |
+| 🎨 **Design** | Clean white & royal-blue, no clutter, only 22.9 MB |
+
+---
+
+## ⬇️ Download
+
+<div align="center">
+
+### [📥 Nexora v0.10.4 — Download APK](https://github.com/mahadixsneha/Nexora/releases/download/v0.10.4/Nexora-release.apk)
+
+</div>
+
+> **Install:** download the APK, allow *"install from unknown sources"* on Android, then open it. Not on Play Store yet — direct APK only.
+
+---
+
+## 🔒 Privacy
 
 [Privacy Policy](https://nexora-privacy-policy-tau.vercel.app)
 
 ---
 
-<div align="center">Built solo by <b>MrDevilEx</b></div>
+<div align="center">
+
+**Built solo by MrDevilEx 🇧🇩**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:102653,100:1746C8&height=120&section=footer" width="100%">
+
+</div>
