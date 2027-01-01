@@ -15,7 +15,7 @@
 
 ---
 
-## 📱 Screenshots
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1800&pause=100000&color=1746C8&center=true&vCenter=true&width=700&lines=%F0%9F%93%B1%20Screenshots" alt="📱 Screenshots"></div>
 
 <div align="center">
 
@@ -25,7 +25,7 @@
 
 ---
 
-## ✨ Features
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1800&pause=100000&color=1746C8&center=true&vCenter=true&width=700&lines=%E2%9C%A8%20Features" alt="✨ Features"></div>
 
 <div align="center">
 
@@ -43,7 +43,7 @@
 
 ---
 
-## ⬇ Download
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=1800&pause=100000&color=1746C8&center=true&vCenter=true&width=700&lines=%E2%AC%87%20Download%20Nexora" alt="⬇ Download Nexora"></div>
 
 <div align="center">
 
@@ -55,7 +55,7 @@
 
 ---
 
-## 🔒 Privacy
+<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=1800&pause=100000&color=1746C8&center=true&vCenter=true&width=700&lines=%F0%9F%94%92%20Privacy" alt="🔒 Privacy"></div>
 
 [Privacy Policy](https://nexora-privacy-policy-tau.vercel.app)
 
