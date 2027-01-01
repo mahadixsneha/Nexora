@@ -4,7 +4,7 @@
 
 <img src="assets/logo.png" width="110" alt="Nexora logo">
 
-### One clean social app for Android — built solo in Bangladesh
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=800&color=1746C8&center=true&vCenter=true&width=620&lines=Posts+%C2%B7+Stories+%C2%B7+Reels+%C2%B7+Chat;One+clean+social+app+for+Android;Built+solo+in+Bangladesh" alt="typing animation">
 
 [![Download APK](https://img.shields.io/badge/%E2%AC%87%20Download%20APK-v0.10.4-1746C8?style=for-the-badge&logo=android&logoColor=white)](https://github.com/mahadixsneha/Nexora/releases/download/v0.10.4/Nexora-release.apk)
 [![Size](https://img.shields.io/badge/Size-22.9%20MB-3DDC84?style=for-the-badge)](https://github.com/mahadixsneha/Nexora/releases)
@@ -14,6 +14,14 @@
 </div>
 
 ---
+
+## 🎬 Live Preview
+
+<div align="center">
+
+<img src="assets/shot-1.jpg" width="24%"> <img src="assets/shot-2.jpg" width="24%"> <img src="assets/shot-3.jpg" width="24%">
+
+</div>
 
 ## 📱 Screenshots
 
